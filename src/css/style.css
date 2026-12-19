@@ -122,6 +122,40 @@ header {
   border: 2px solid #fff;
 }
 
+/* Section Categories */
+.section-categories{
+  margin-top: 4rem;
+}
+
+.categories-container {
+  display: flex;
+  place-content: center;
+  gap: 2rem;
+}
+
+.cat-btn {
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #fff;
+  border: 1px solid #ebebeb;
+  border-radius: 1.5rem;
+  cursor: pointer;
+}
+
+.cat-btn:hover {
+  border-color: #1b1b1b;
+}
+
+.cat-btn.active {
+  background: #1b1b1b;
+  color: #fff;
+  border-color: #1b1b1b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .06);
+  transform: scale(1.02);
+}
+
+
 /* Footer */
 .footer {
   max-width: 1440px;
