@@ -7,7 +7,7 @@
   <meta name="author" content="Davi-src">
   <!--======= Style =======-->
   <link rel="stylesheet" href="src/css/style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="https://kit.fontawesome.com/d680c3c47c.js" crossorigin="anonymous"></script>
   <!--======= Title =======-->
   <title>Sakura Sushi - Sushi Premium</title>
 </head>
@@ -34,7 +34,7 @@
     </div>
   </header>
 
-  <main class="container">
+  <main>
     <div class="hero">
       <video class="hero-video" id="video" muted autoplay playsinline loop width="1280" height="720" src="assets/Sony 4K Demo - Sushi in Dolby Digital.mp4">
       </video>
@@ -66,9 +66,34 @@
     </div>
   </main>
 
-  <section class="section-search"></section>
+  <section class="section-search">
+    <div class="search-container">
+      <div class="search">
+        <span>
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </span>
+        <input type="text" id="search" placeholder="Buscar prato...">
+      </div>
 
-  <section class="section-categories container">
+      <div class="sort-container">
+        <div class="sort-order">
+          <p>
+            <span>Ordenar por: </span>Mais vendidos <i class="fa-solid fa-chevron-down"></i>
+          </p>
+        </div>
+        <div class="format-view">
+          <button class="view-btn active">
+            ⊞
+          </button>
+          <button class="view-btn">
+            ☰
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-categories">
     <div class="categories">
       <div class="categories-container">
         <button class="cat-btn active">
