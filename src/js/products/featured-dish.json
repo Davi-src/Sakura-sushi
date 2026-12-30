@@ -1,7 +1,7 @@
 {
   "escolhaDoChef" : {
-    "tag": "escolha do chef",
-    "titulo": "Combinado Especial do chef 👑",
+    "tag": "escolha do chef 👑",
+    "titulo": "Combinado Especial do Chef",
     "nota": 4.9,
     "avaliacoes": 523,
     "descricao": "50 peças preparadas diariamente com ingredientes frescos e selecionados. Ideal para compartilhar e conhecer os sabores mais pedidos da casa.",
@@ -15,6 +15,6 @@
     "avaliacoes": 523,
     "descricao": "50 peças preparadas diariamente com ingredientes frescos e selecionados. Ideal para compartilhar e conhecer os sabores mais pedidos da casa.",
     "preco": 129.90,
-    "imagem": "https://images.unsplash.com/photo-1553621042-f6e147245754?q=80&w=1450&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+    "imagem": ""
   }
 }
